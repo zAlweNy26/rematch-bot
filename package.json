@@ -1,0 +1,19 @@
+{
+  "name": "rematch-bot",
+  "type": "module",
+  "private": true,
+  "module": "index.ts",
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "discord.js": "^14.21.0",
+    "ofetch": "^1.4.1",
+    "steamapi": "^3.1.3"
+  },
+  "devDependencies": {
+    "@antfu/eslint-config": "^4.17.0",
+    "@types/bun": "latest",
+    "eslint": "^9.31.0"
+  }
+}
